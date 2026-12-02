@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vcs-root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="504dc469-4246-4da0-8032-232a160c4f98" type="jetbrains.git" modification-check-interval="5" xsi:noNamespaceSchemaLocation="https://www.jetbrains.com/teamcity/schemas/2025.3/project-config.xsd">
+  <name>My_repo</name>
+  <param name="agentCleanFilesPolicy" value="ALL_UNTRACKED" />
+  <param name="agentCleanPolicy" value="ON_BRANCH_CHANGE" />
+  <param name="authMethod" value="PASSWORD" />
+  <param name="branch" value="master" />
+  <param name="ignoreKnownHosts" value="true" />
+  <param name="push_url" value="https://github.com/igorsprint-code/example-teamcity.git" />
+  <param name="secure:password" value="credentialsJSON:ae5b3fca-4cd2-4fbe-a85b-b25f6478f458" />
+  <param name="submoduleCheckout" value="CHECKOUT" />
+  <param name="teamcity:branchSpec" value="+:refs/heads/*" />
+  <param name="url" value="https://github.com/igorsprint-code/example-teamcity.git" />
+  <param name="useAlternates" value="AUTO" />
+  <param name="userForTags" value="test" />
+  <param name="username" value="igorsprint-code" />
+  <param name="usernameStyle" value="USERID" />
+</vcs-root>
+
