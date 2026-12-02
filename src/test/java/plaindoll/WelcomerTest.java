@@ -32,4 +32,8 @@ public class WelcomerTest {
 	public void welcomerSaysSomething(){
 		assertThat(welcomer.saySome(), containsString("something"));
 	}
+	@Test
+	public void welcomerSaysNewSpeech(){
+		assertThat(welcomer.sayNewSpeech(), containsString("Hunter"));
+	}
 }
